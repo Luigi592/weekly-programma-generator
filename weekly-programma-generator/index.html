@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <title>Generatore Programma</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
+</head>
+
+<body>
+
+<div class="layout">
+
+  <!-- EDITOR -->
+  <aside class="editor">
+    <h2>Generatore Programma</h2>
+
+    <label>Periodo</label>
+    <input id="periodo" placeholder="01/01/26 al 02/01/2026">
+
+    <label>Giorni della settimana</label>
+    <div id="day-selector"></div>
+
+    <div id="editor-days"></div>
+
+    <button id="export">Scarica PNG</button>
+  </aside>
+
+  <!-- PREVIEW -->
+  <main class="preview">
+    <div id="card" class="card">
+
+      <header class="hero">
+        <img src="assets/icons/programma_settimanale.png" class="header-img">
+        <div id="card-periodo" class="subtitle">__/__/__ al __/__/____</div>
+      </header>
+
+      <div id="card-body"></div>
+
+      <img src="assets/icons/logo.png" class="footer-img">
+    </div>
+  </main>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
